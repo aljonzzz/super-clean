@@ -1,5 +1,10 @@
+import { Suspense } from "react";
 import BookingPage from "./BookingPage";
 
 export default function Page() {
-  return <BookingPage />;
+  return (
+    <Suspense fallback={<div>Loading...</div>}>
+      <BookingPage />
+    </Suspense>
+  );
 }
