@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+/* =========================
+   🎨 LIGHT MODE
+   ========================= */
+:root {
+  --color-bg: 255 255 255;
+  --color-bg-secondary: 238, 209, 55;
+  --color-link: 255 255 250;
+  --color-bg-footer: 225,225,225 ;
+
+
+  /* light yellow */
+  --color-bg-sec: 242, 242, 242;
+  --color-bg-btn: 255 255 255;
+  --color-whiteblack: 255 255 255;
+  --cta-text: 238, 209, 50;
+  /* yellow (light mode) */
+
+
+  --color-accent-green: 34 197 94;
+  --color-accent-blue: 59 130 246;
+
+
+  --color-text: 17 24 39;
+  --color-text-muted: 107 114 128;
+
+  --color-primary: 234 179 8;
+  --color-primary-hover: 202 138 4;
+
+  --color-border: 229 231 235;
+  --color-card: 255 255 255;
+
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+
+  --glow-opacity-strong: 0.28;
+  --glow-opacity-soft: 0.18;
+}
+
+/* =========================
+   🌙 DARK MODE
+   ========================= */
+.dark {
+  --color-bg: 17 24 39;
+  --color-bg-secondary: 31 41 55;
+  --color-bg-sec: 17 24 30;
+  --color-link: 238, 209, 55;
+  --color-bg-footer: 13, 17, 23 ;
+
+  --color-bg-btn: 238, 209, 55;
+  --color-whiteblack: 0 0 0 / 0.2;
+  --cta-text: 255, 255, 255;
+  /* white (dark mode) */
+
+  
+  --color-text: 243 244 246;
+  --color-text-muted: 156 163 175;
+
+  --color-primary: 250 204 21;
+  --color-primary-hover: 234 179 8;
+
+  --color-border: 55 65 81;
+  --color-card: 31 41 55;
+
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.4);
+
+  --glow-opacity-strong: 0.12; /* dimmer in dark mode */
+  --glow-opacity-soft: 0.08;
+}
+
+/* =========================
+   HOVER LIFT EFFECT
+   ========================= */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (min-width: 768px) {
+  .hover-lift:hover {
+    transform: translateY(-1px);
+  }
+}
+
+/* =========================
+   BASE
+   ========================= */
+html {
+  color-scheme: light dark;
+  transition:
+    background-color 0.1s ease,
+    color 0.1s ease;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: rgb(var(--color-bg));
+  color: rgb(var(--color-text));
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* =========================
+   UTILITIES
+   ========================= */
+
+/* Backgrounds */
+.bg-base {
+  background: rgb(var(--color-bg));
+  transition: background-color 0.3s ease;
+}
+
+.bg-base-sec {
+  background: rgb(var(--color-bg-sec));
+  transition: background-color 0.3s ease;
+}
+.bg-base-footer {
+  background: rgb(var(--color-bg-footer));
+  transition: background-color 0.3s ease;
+}
+
+.bg-card {
+  background: rgb(var(--color-card));
+  box-shadow: var(--shadow-soft);
+}
+
+
+/* Text */
+.text-bold {
+  @apply font-bold select-none;
+  transition: color 0.3s ease;
+}
+.text-semibold {
+  @apply font-semibold select-none;
+  transition: color 0.3s ease;
+}
+
+.text-main {
+  color: rgb(var(--color-text));
+  transition: color 0.3s ease;
+}
+
+.text-muted {
+  @apply select-none;
+  color: rgb(var(--color-text-muted));
+  transition: color 0.3s ease;
+}
+
+/* Buttons */
+.btn-primary {
+  background: rgb(var(--color-primary));
+  color: rgb(255, 255, 255);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: rgb(var(--color-primary-hover));
+}
+
+.btn-outline {
+  border: 1px solid rgb(var(--color-primary));
+  color: rgb(var(--color-primary));
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: rgb(var(--color-primary));
+  color: black;
+}
